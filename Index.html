@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrapper pantalla" id="login">
+    <form>
+      <h1>Inicia Sesión</h1>
+      <div class="input-box">
+        <input type="text" placeholder="Usuario" required />
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Contraseña" required />
+      </div>
+
+      <div class="remember-forgot">
+        <label><input type="checkbox"> Recuérdame</label>
+        <a href="#" onclick="mostrar('recuperar'); return false;">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <button type="submit" class="btn">Iniciar Sesion</button>
+
+      <div class="register-link">
+        <p>¿No tienes una cuenta?
+           <a href="#" onclick="mostrar('registro'); return false;">Regístrate</a>
+        </p>
+        <p style="margin-top:12px;">
+           <a href="#" onclick="mostrar('actualizar'); return false;">Actualizar contraseña</a>
+        </p>
+
+        <div class="social-links" style="margin-top:18px;">
+          <a href="https://www.facebook.com/" target="_blank" style="margin:0 8px; color:#fff; font-size:24px;">
+            <i class='bx bxl-facebook'></i>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" style="margin:0 8px; color:#fff; font-size:24px;">
+            <i class='bx bxl-instagram'></i>
+          </a>
+          <a href="https://github.com/ParandaS" target="_blank" style="margin:0 8px; color:#fff; font-size:24px;">
+           <i class='bx bxl-github'></i></a>
+          </a>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="wrapper pantalla oculto" id="registro">
+    <form>
+      <h1>Registrarse</h1>
+      <div class="input-box">
+        <input type="text" placeholder="Usuario" required />
+      </div>
+      <div class="input-box">
+        <input type="email" placeholder="Correo" required />
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Contraseña" required />
+      </div>
+      <button type="submit" class="btn">Crear cuenta</button>
+      <div class="register-link">
+        <p>¿Ya tienes cuenta?
+           <a href="#" onclick="mostrar('login'); return false;">Inicia sesión</a>
+        </p>
+      </div>
+    </form>
+  </div>
+
+  <div class="wrapper pantalla oculto" id="recuperar">
+    <form>
+      <h1>Recuperar Contraseña</h1>
+      <div class="input-box">
+        <input type="email" placeholder="Correo registrado" required />
+      </div>
+      <button type="submit" class="btn">Enviar enlace</button>
+      <div class="register-link">
+        <p><a href="#" onclick="mostrar('login'); return false;">Volver al login</a></p>
+      </div>
+    </form>
+  </div>
+
+  <div class="wrapper pantalla oculto" id="actualizar">
+    <form>
+      <h1>Actualizar Contraseña</h1>
+      <div class="input-box">
+        <input type="password" placeholder="Nueva contraseña" required />
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Confirmar contraseña" required />
+      </div>
+      <button type="submit" class="btn">Actualizar</button>
+      <div class="register-link">
+        <p><a href="#" onclick="mostrar('login'); return false;">Volver al login</a></p>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
